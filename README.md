@@ -40,7 +40,7 @@ Projetos que estou atualmente desenvolvendo, estudando ou planejando continuar e
 
 **Stack:** Java • Spring Boot • React • PostgreSQL
 
-[🔗 Ver repositório](https://github.com/GoulartHenrique01/Farma)
+[🔗 Ver repositório](https://github.com/GoulartHenrique01/FarmaNovo)
 
 ---
 
